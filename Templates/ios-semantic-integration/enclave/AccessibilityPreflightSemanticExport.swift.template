@@ -1,0 +1,13 @@
+import Foundation
+
+// Warning: proposed and not applied.
+// This semantic export is generated for review only and does not modify app source automatically.
+//
+// App slug: {{APP_SLUG}}
+// App root: {{APP_ROOT}}
+// Project root: {{PROJECT_ROOT}}
+
+public enum AccessibilityPreflightSemanticExport {
+    public static let reviewStatus = "proposed and not applied"
+    public static let reviewInstruction = "review and apply after approval."
+}

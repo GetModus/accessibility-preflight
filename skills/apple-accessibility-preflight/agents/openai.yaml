@@ -1,0 +1,7 @@
+interface:
+  display_name: "Apple Accessibility Preflight"
+  short_description: "Audit Apple app accessibility before release"
+  default_prompt: "Use $apple-accessibility-preflight to run `accessibility-preflight preflight .`, review generated remediation or semantic-integration artifacts, apply approved patches only on a dedicated review branch, and rerun until only assisted-verification items remain."
+
+policy:
+  allow_implicit_invocation: true
